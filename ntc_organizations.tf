@@ -8,7 +8,7 @@
 # ¦ NTC ORGANIZATIONS
 # ---------------------------------------------------------------------------------------------------------------------
 module "ntc_organizations" {
-  source = "github.com/nuvibit-terraform-collection/terraform-aws-ntc-organizations?ref=2.4.0"
+  source = "github.com/nuvibit-terraform-collection/terraform-aws-ntc-organizations?ref=2.5.0"
 
   region = "eu-central-1"
   # -------------------------------------------------------------------------------------------------------------------
